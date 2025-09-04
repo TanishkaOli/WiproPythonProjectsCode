@@ -1,0 +1,69 @@
+==> What are functions?
+
+    A function is a block of reusable code that performs a specific task.
+
+==> Why do we use functions?
+
+    Reduces repetition
+    Increases modularity
+    Makes code easy to read and debug
+
+==>  Syntax:
+
+    def function_name(parameters):  #function definition
+        # block of code
+        return value
+
+==>  Example:
+
+    def greet(name):
+        return f"Hello, {name}!"
+
+    print(greet("Tanishka"))
+
+
+==> types of functions :
+    1.Built-in functions
+    2.User defined functions
+    3.Recursive functions
+
+
+==> Built-In Functions & range()
+
+    already provided by python.
+
+    len()	        Returns length
+    type()	        Returns type of variable
+    str(), int()	Converts values
+
+==> range():Used to generate sequences of numbers.
+    example:
+
+    for i in range(5):   # 0, 1, 2, 3, 4
+    print(i)
+
+==> User-Defined Functions
+
+     defined/created by the programmers.
+
+     def add(x, y):  #parameters = input
+     return x + y    #return = outputs value to caller.
+
+
+==> Reursive Functions
+
+     When a function calls itself.
+
+     Example (factorial):
+
+        def factorial(n):
+            if n == 0: return 1
+            return n * factorial(n - 1)
+
+
+    Types of recursive functions:
+
+        1.Direct Recursion: A() -> A() also called binary recursion 
+        2.Indirect Recursion: A()-> B()->A()
+
+

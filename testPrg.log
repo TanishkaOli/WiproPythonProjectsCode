@@ -1,0 +1,12 @@
+2025-07-17 15:07:21,762 -> DEBUG -> This is an debug level message
+2025-07-17 15:07:21,763 -> INFO -> This is an Info level message
+2025-07-17 15:07:21,763 -> WARNING -> This is an warning level message
+2025-07-17 15:08:31,241 -> DEBUG -> This is an debug level message
+2025-07-17 15:08:31,241 -> INFO -> This is an Info level message
+2025-07-17 15:08:31,241 -> WARNING -> This is an warning level message
+2025-07-17 15:09:25,634 -> ERROR -> Exception Occurred!
+Traceback (most recent call last):
+  File "/home/anshu/Desktop/workspace/WIPRO/Day10/loggingException1.py", line 11, in <module>
+    10 / 0.0
+    ~~~^~~~~
+ZeroDivisionError: float division by zero
